@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>சுந்தர்ராஜு – என் வாழ்க்கைக் கதை</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Mukta:wght@500;700;800&family=Noto+Sans+Tamil:wght@500;700;800&family=Noto+Serif+Tamil:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f5ef;--surface:#ffffff;--ink:#1c2a25;--muted:#5a6b64;--river:#1f5266;--gold:#d99a14;--gold-soft:#fbefcf;--line:#d5ddd3;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#13201c;--surface:#1b2b26;--ink:#e8efe9;--muted:#9fb2a9;--river:#7cc0d6;--gold:#f0b73a;--gold-soft:#3a3115;--line:#2c4039;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#13201c;--surface:#1b2b26;--ink:#e8efe9;--muted:#9fb2a9;--river:#7cc0d6;--gold:#f0b73a;--gold-soft:#3a3115;--line:#2c4039;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Serif Tamil",Lora,Georgia,serif;line-height:1.95;font-size:1.05rem}
+h1,h2,h3,button,.sans{font-family:"Noto Sans Tamil",Mukta,"Segoe UI",Arial,sans-serif}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#prog{position:fixed;top:0;left:0;height:4px;width:0;background:var(--gold);z-index:20}
+header{max-width:960px;margin:0 auto;padding:3.5rem 1.25rem 2rem}
+header h1{font-size:clamp(2.6rem,9vw,5.5rem);line-height:1;margin:0 0 .6rem;font-weight:800;letter-spacing:-.02em;color:var(--river)}
+header p{max-width:34rem;color:var(--muted);margin:.3rem 0}
+.themebtn{float:right;background:none;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:.3rem .9rem;cursor:pointer;font-weight:500}
+main{max-width:960px;margin:0 auto;padding:0 1.25rem 4rem}
+.family{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.4rem 1.5rem;margin-bottom:2.2rem}
+.family h2{margin:.1rem 0 .6rem;font-size:1.5rem}
+.fam-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem 1.5rem}
+.fam-grid dt{font-family:"Noto Sans Tamil",Mukta,sans-serif;font-weight:700;color:var(--river)}
+.fam-grid dd{margin:0 0 .3rem;color:var(--muted)}
+.fam2{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-bottom:2.2rem}
+.fcol{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.3rem 1.4rem}
+.fcol.mine{border-color:var(--gold);background:linear-gradient(var(--gold-soft),var(--surface) 55%)}
+.fcol h2{margin:0 0 .2rem;font-size:1.45rem}
+.fcol>p{margin:0 0 1rem;color:var(--muted);font-size:.95rem;line-height:1.5}
+.fcol h3{margin:1rem 0 .5rem;font-size:.95rem;color:var(--river)}
+.row{display:flex;flex-wrap:wrap;gap:.6rem}
+.row.join{align-items:center}
+.row.join .amp{font-family:"Noto Sans Tamil",Mukta,sans-serif;font-weight:800;color:var(--gold);font-size:1.4rem}
+.person{display:flex;align-items:center;gap:.65rem;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.45rem .9rem .45rem .5rem}
+.person i{flex:none;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--river);color:var(--surface);display:grid;place-items:center;font-style:normal;font-family:"Noto Sans Tamil",Mukta,sans-serif;font-weight:800}
+.person.g i{background:var(--gold);color:#2b2005}
+.person b{display:block;font-family:"Noto Sans Tamil",Mukta,sans-serif;line-height:1.2}
+.person span{display:block;color:var(--muted);font-size:.85rem;line-height:1.2}
+.kids{position:relative;margin-top:.9rem;padding-left:1.3rem;border-left:3px solid var(--gold)}
+.kids .person{margin-bottom:.6rem}
+@media (max-width:760px){.fam2{grid-template-columns:1fr}}
+.kv{margin-top:3rem}
+.kv>h2{font-size:clamp(1.7rem,4vw,2.3rem);margin:0 0 .3rem;color:var(--river)}
+.kv>p{color:var(--muted);margin:0 0 1.4rem}
+.kvgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.1rem}
+.poem{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:12px;padding:1.1rem 1.3rem}
+.poem h3{margin:0 0 .5rem;font-size:1.15rem;color:var(--river)}
+.poem p{margin:0;white-space:pre-line;line-height:1.9}
+.layout{display:grid;grid-template-columns:230px 1fr;gap:2rem;align-items:start}
+nav.rail{position:sticky;top:1rem;display:flex;flex-direction:column;gap:.35rem;border-left:3px solid var(--line);padding-left:.4rem}
+nav.rail button{text-align:left;background:none;border:0;border-left:4px solid transparent;margin-left:-.45rem;padding:.55rem .8rem;color:var(--muted);font-size:1rem;cursor:pointer;border-radius:0 8px 8px 0}
+nav.rail button small{display:block;font-weight:500;opacity:.8}
+nav.rail button[aria-selected="true"]{border-left-color:var(--gold);color:var(--ink);background:var(--surface);font-weight:700}
+#panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.8rem 1.6rem;min-height:420px}
+#panel.turning{border-color:var(--gold);box-shadow:0 0 0 4px var(--gold-soft)}
+#panel h2{font-size:clamp(1.7rem,4vw,2.3rem);line-height:1.15;margin:0 0 .3rem}
+.meta{font-family:"Noto Sans Tamil",Mukta,sans-serif;color:var(--river);font-weight:700;margin:0 0 1.1rem}
+#panel p{max-width:38rem;margin:0 0 1rem}
+.friends{margin-top:1.4rem;border-top:1px solid var(--line);padding-top:1rem}
+.friends h3{margin:0 0 .6rem;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;padding:0;margin:0;list-style:none}
+.chips li{background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:.15rem .85rem;font-family:"Noto Sans Tamil",Mukta,sans-serif;font-weight:500}
+.steps{display:flex;justify-content:space-between;margin-top:1.8rem;gap:.8rem}
+.steps button{background:var(--river);color:#fff;border:0;border-radius:8px;padding:.6rem 1.1rem;font-size:1rem;font-weight:700;cursor:pointer}
+:root[data-theme="dark"] .steps button{color:#0e1714}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .steps button{color:#0e1714}}
+.steps button[disabled]{opacity:.35;cursor:default}
+@media (max-width:760px){.layout{grid-template-columns:1fr}
+nav.rail{position:static;flex-direction:row;overflow-x:auto;border-left:0;border-bottom:3px solid var(--line);padding:0}
+nav.rail button{border-left:0;border-bottom:4px solid transparent;margin:0;border-radius:8px 8px 0 0;white-space:nowrap}
+nav.rail button[aria-selected="true"]{border-bottom-color:var(--gold)}
+nav.rail button small{display:none}}
+@media (prefers-reduced-motion:no-preference){#panel{animation:in .35s ease}@keyframes in{from{opacity:.4;transform:translateY(8px)}}}
+footer{text-align:center;color:var(--muted);padding:1rem;font-size:.95rem}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<header>
+  <button class="themebtn" id="theme" aria-label="ஒளி அல்லது இருள் தோற்றம்">தோற்றம்</button>
+  <h2>சுந்தர்ராஜுவின் சுயசரிதை</h2>
+  <p>அணைப்பாடியிலிருந்து. என் வாழ்க்கையை என் சொந்த வார்த்தைகளில் சொல்கிறேன்: கிராமங்கள், நண்பர்கள், கடினமான ஆண்டுகள், என்னை உயர்த்திய என் குரு.</p>
+</header>
+
+<main>
+  <div class="fam2">
+    <section class="fcol" aria-labelledby="fh1">
+      <h2 id="fh1">நான் பிறந்த குடும்பம்</h2>
+      <p>என்னைப் பெற்று வளர்த்த குடும்பம்.</p>
+      <div class="row join">
+        <div class="person"><i>ரா</i><div><b>சி. ராமசாமி</b><span>தந்தை</span></div></div>
+        <span class="amp" aria-hidden="true">&amp;</span>
+        <div class="person"><i>செ</i><div><b>செல்வம்</b><span>தாய்</span></div></div>
+      </div>
+      <h3>அண்ணன் மற்றும் தங்கை</h3>
+      <div class="row">
+        <div class="person"><i>பா</i><div><b>பால்ராஜ்</b><span>அண்ணன்</span></div></div>
+        <div class="person"><i>சு</i><div><b>சுதா</b><span>தங்கை</span></div></div>
+      </div>
+      <h3>உடன்பிறந்தவர்கள்</h3>
+      <div class="row">
+        <div class="person"><i>க</i><div><b>கனகராஜ்</b></div></div>
+        <div class="person"><i>ம</i><div><b>மருதபாண்டியன்</b></div></div>
+        <div class="person"><i>த</i><div><b>தமிழ்செல்வன்</b></div></div>
+        <div class="person"><i>ம</i><div><b>மருதாம்பாள்</b></div></div>
+        <div class="person"><i>த</i><div><b>தமிழ்மணி</b></div></div>
+      </div>
+    </section>
+    <section class="fcol mine" aria-labelledby="fh2">
+      <h2 id="fh2">நான் உருவாக்கிய குடும்பம்</h2>
+      <p>என் மனைவி மற்றும் இரண்டு குழந்தைகள்.</p>
+      <div class="row join">
+        <div class="person g"><i>சு</i><div><b>சுந்தரராஜ்</b><span>நான்</span></div></div>
+        <span class="amp" aria-hidden="true">&amp;</span>
+        <div class="person g"><i>அ</i><div><b>அனிதா</b><span>மனைவி, பி.இ. பட்டதாரி</span></div></div>
+      </div>
+      <h3>எங்கள் குழந்தைகள்</h3>
+      <div class="kids">
+        <div class="person g"><i>சி</i><div><b>சிவனேசன்</b><span>மகன்</span></div></div>
+        <div class="person g"><i>மே</i><div><b>மேகமித்ரா</b><span>மகள்</span></div></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="layout">
+    <nav class="rail" role="tablist" aria-label="அத்தியாயங்கள்" id="rail"></nav>
+    <article id="panel" role="tabpanel" tabindex="-1"></article>
+  </div>
+  <section class="kv" aria-labelledby="kvh">
+    <h2 id="kvh">என் வாழ்க்கையைப் பற்றிய 20 கவிதைகள்</h2>
+    <p>என் கதையின் ஒவ்வொரு கட்டத்தையும் நினைத்து எழுதியவை.</p>
+    <div class="kvgrid" id="kvgrid"></div>
+  </section>
+</main>
+<footer>அணைப்பாடி சுந்தரராஜின் வாழ்க்கைக் கதை</footer>
+
+<script>
+const chapters = [
+  {
+    title: "இழுப்பைக்குடி", short: "பிறப்பு முதல் 5 வயது வரை", meta: "என் தாயின் சொந்த ஊர்",
+    text: [
+      "நான் என் தாயின் சொந்த ஊரான இழுப்பைக்குடியில், சி. ராமசாமி மற்றும் செல்வம் தம்பதிக்குப் பிறந்தேன்.",
+      "எனக்கு ஓர் அண்ணன் பால்ராஜ், ஒரு தங்கை சுதா. எனக்கு ஐந்து வயது ஆகும் வரை இழுப்பைக்குடியிலேயே வளர்ந்தேன்."
+    ],
+    friends: []
+  },
+  {
+    title: "அணைப்பாடி", short: "5 வயது முதல் 3ஆம் வகுப்பு வரை", meta: "என் சொந்த ஊர்",
+    text: [
+      "ஐந்து வயதில் என் சொந்த ஊரான அணைப்பாடிக்கு வந்தேன். அங்கே வளர்ந்து, 3ஆம் வகுப்பு வரை படித்தேன்.",
+      "அந்தக் காலம் கிராம நட்புகளின் காலம். என்னுடன் விளையாடிப் படித்த நண்பர்களை இன்றும் நினைவில் வைத்திருக்கிறேன்."
+    ],
+    friends: ["பிரபாகரன்","தேவேந்திரன்","கனகராஜ்","ரமேஷ்","சேகர்","சுரேஷ்","சிவானந்தம்","முத்துசாமி","முருகேசன்","ராஜமாணிக்கம்"],
+    friendsNote: "அணிப்பாடி நண்பர்கள் மற்றும் பலர்"
+  },
+  {
+    title: "சிறுகனூர்", short: "4ஆம் வகுப்பு, இரண்டு ஆண்டுகள்", meta: "இயேசு கிறிஸ்து கருணை இல்லம்",
+    text: [
+      "அதன் பிறகு 4ஆம் வகுப்பு படிக்க சிறுகனூரில் உள்ள இயேசு கிறிஸ்து கருணை இல்லத்திற்குச் சென்றேன். ஓராண்டு தோல்வியடைந்ததால் அங்கு இரண்டு ஆண்டுகள் இருந்தேன்.",
+      "அங்கே உணவிலும் சமூகத்திலும் மக்களிடையே பல பாகுபாடுகளைக் கண்டேன். ஒவ்வொரு ஞாயிறும் பிரார்த்தனை நடக்கும். தினமும் சுற்றுப்புறத்தைச் சுத்தம் செய்த பிறகே படிப்பு தொடங்கும். விதிகள் கண்டிப்பானவை.",
+      "உணவு போதாமையால் அந்த இடம் எனக்குப் பிடிக்கவில்லை; அதனால் ஸ்ரீரங்கம் செல்ல முடிவு செய்தேன்."
+    ],
+    friends: ["சந்திரசேகர்","செல்வேந்திரன்","அசோக்","மதியழகன்","லோகநாதன்"],
+    friendsNote: "சிறுகனூர் நண்பர்கள் மற்றும் பலர்"
+  },
+  {
+    title: "ஸ்ரீரங்கம்", short: "5ஆம் வகுப்பு முதல் பள்ளி முடிவு வரை", meta: "சி.டி. சௌத்ரி, என் குருவும் என் பள்ளிகளும்",
+    text: [
+      "ஸ்ரீரங்கத்தில் சி.டி. சௌத்ரியான சிதம்பரம் செட்டியார் சத்திரத்தில் தங்கினேன். 5 முதல் 8ஆம் வகுப்பு வரை கிழக்கு ரெங்க நடுநிலைப் பள்ளியிலும், பிறகு ஸ்ரீரங்கம் ஆண்கள் மேல்நிலைப் பள்ளியிலும் படித்தேன்.",
+      "சி.டி. சௌத்ரியை நிர்வகிப்பவர் எஸ். கண்ணன்; அவரே என் அன்பான குரு. அங்கும் விதிமுறைகள் இருந்தன; அசைவ உணவு முற்றிலும் அனுமதி இல்லை.",
+      "சத்திரத்தின் நடைமுறைப்படி பல பணிகளைச் செய்தேன். அதற்கு ஈடாக உணவும் கல்வியும் இலவசமாகக் கிடைத்தன."
+    ],
+    friends: []
+  },
+  {
+    title: "திருப்புமுனை", short: "11ஆம் வகுப்பு", meta: "இரண்டாவது வாய்ப்பு", turning: true,
+    text: [
+      "11ஆம் வகுப்பில் தோல்வியடைந்தேன். சி.டி. சௌத்ரியின் விதிப்படி, அடுத்த ஆண்டு அங்கே தங்க முடியாது.",
+      "திடீரென என் அன்பான குரு கண்ணன் என்னை அழைத்தார். எனக்கு ஊக்கமளித்து, தங்குவதற்கு வாய்ப்புத் தந்தார். மீண்டும் தேர்வு எழுதி, இம்முறை தேர்ச்சி பெற்றேன்.",
+      "அது என்னால் மறக்க முடியாத நினைவு; என்னை மேலும் உயர்த்திய திருப்புமுனை."
+    ],
+    friends: []
+  },
+  {
+    title: "அரியலூர்", short: "பி.எஸ்சி இயற்பியல்", meta: "அரசு விடுதியில் கல்லூரி நாட்கள்",
+    text: [
+      "பள்ளிக்குப் பிறகு அரியலூர் சென்று பி.எஸ்சி இயற்பியல் படித்தேன். அங்குள்ள அரசு விடுதியில் தங்கினேன்; அதனால் கல்லூரி வாழ்க்கை என்பது பல நண்பர்களுடன் சேர்ந்து வாழ்வதாக அமைந்தது.",
+      "சி.டி. சௌத்ரியில் கற்ற ஒழுக்கமும் உழைப்பும் என்னுடன் வந்தன. ஒரே நாட்களையும் படிப்பையும் பகிர்ந்த புதிய நண்பர் வட்டத்தை விடுதி எனக்குத் தந்தது.",
+      "என் துறைத் தலைவர் பட்டப்படிப்புக்கு அப்பாலும் சிந்திக்க வழிகாட்டினார். அவரது அறிவுரைப்படி எம்.சி.ஏ படிக்க டான்செட் தேர்வுக்கு விண்ணப்பித்து எழுதினேன். நல்ல கட்-ஆஃப் மதிப்பெண் பெற்றேன். அந்த முடிவு அடுத்த கதவைத் திறந்தது."
+    ],
+    friends: ["கார்த்திகேயன்","ரமேஷ்","இளையராஜா","சதீஷ்","சரவணன்","செல்வகுமார்","ஜெயசீலன்","அறிவழகன்","ராதாகிருஷ்ணன்","வெங்கடாசலம்","பிரகாஷ்"],
+    friendsNote: "அரியலூர் விடுதி நண்பர்கள் மற்றும் பலர்"
+  },
+  {
+    title: "கோயம்புத்தூர்", short: "எம்.சி.ஏ", meta: "ஹிந்துஸ்தான் பொறியியல் கல்லூரி, அண்ணா பல்கலைக்கழகம்",
+    text: [
+      "டான்செட் கட்-ஆஃப் மதிப்பெண்ணுடன் உயர்கல்விக்காக கோயம்புத்தூர் சென்றேன். அண்ணா பல்கலைக்கழகத்துடன் இணைந்த ஹிந்துஸ்தான் பொறியியல் கல்லூரியில் எம்.சி.ஏ சேர்ந்தேன்.",
+      "அரியலூரில் இயற்பியல் பட்டத்திலிருந்து நகரத்தில் கணினிப் பயன்பாட்டியல் படிப்புக்கு மாறியது பெரிய மாற்றம். புதிய பாடங்களைக் கற்க வேண்டியிருந்தது; ஆனால் முந்தைய ஆண்டுகளில் உருவான பழக்கங்கள் என்னைத் தாங்கின.",
+      "இங்கும் இந்த ஆண்டுகளை என்னுடன் சேர்ந்து படித்துக் கழித்த நல்ல நண்பர்கள் கிடைத்தனர்."
+    ],
+    friends: ["சசிகுமார்","மைல்சாமி","சுரேஷ்","மன்சுக்லால்","குமரவேல்"],
+    friendsNote: "எம்.சி.ஏ நண்பர்கள் மற்றும் பலர்"
+  }
+];
+
+const rail = document.getElementById("rail");
+const panel = document.getElementById("panel");
+let cur = 0;
+
+chapters.forEach((c, i) => {
+  const b = document.createElement("button");
+  b.type = "button"; b.role = "tab"; b.id = "tab" + i;
+  b.innerHTML = c.title + "<small>" + c.short + "</small>";
+  b.addEventListener("click", () => show(i, true));
+  rail.appendChild(b);
+});
+
+function show(i, focus) {
+  cur = i;
+  const c = chapters[i];
+  [...rail.children].forEach((b, k) => b.setAttribute("aria-selected", k === i));
+  panel.className = c.turning ? "turning" : "";
+  panel.setAttribute("aria-labelledby", "tab" + i);
+  let h = "<h2>" + c.title + "</h2><p class='meta'>" + c.meta + "</p>";
+  c.text.forEach(t => h += "<p>" + t + "</p>");
+  if (c.friends.length) {
+    h += "<div class='friends'><h3>" + c.friendsNote + "</h3><ul class='chips'>" +
+      c.friends.map(f => "<li>" + f + "</li>").join("") + "</ul></div>";
+  }
+  h += "<div class='steps'><button type='button' id='prev'" + (i === 0 ? " disabled" : "") + ">முந்தையது</button>" +
+       "<button type='button' id='next'" + (i === chapters.length - 1 ? " disabled" : "") + ">அடுத்தது</button></div>";
+  panel.innerHTML = h;
+  document.getElementById("prev").onclick = () => show(cur - 1, true);
+  document.getElementById("next").onclick = () => show(cur + 1, true);
+  document.getElementById("prog").style.width = ((i + 1) / chapters.length * 100) + "%";
+  if (focus) { panel.focus({preventScroll: true}); panel.scrollIntoView({behavior: "smooth", block: "start"}); }
+}
+
+const themeBtn = document.getElementById("theme");
+themeBtn.addEventListener("click", () => {
+  const root = document.documentElement;
+  const dark = getComputedStyle(root).colorScheme === "dark" || root.dataset.theme === "dark";
+  root.dataset.theme = dark ? "light" : "dark";
+});
+
+const poems = [
+ ["1. தாயின் மடி","எழுப்பைக்குடி என் தாயின் ஊரு,\nஎன் முதல் மூச்சு அங்கே தொடங்கியது;\nஐந்து வயது வரை அன்பில் நனைந்தேன்,\nஅம்மாவின் மடியே என் முதல் ஊர்."],
+ ["2. மண்வாசனை","சொந்த மண்ணின் வாசம் தேடி\nஅணிப்பாடிக்கு வந்தேன் சிறுவனாய்;\nபுழுதியில் விளையாடிப் பள்ளி சென்றேன்,\nவேர் அங்கே ஆழமாய் இறங்கியது."],
+ ["3. கிராம நண்பர்கள்","பிரபாகரன், தேவேந்திரன், ரமேஷ், சேகர்,\nமுருகேசன், முத்துசாமி, சிவானந்தம்;\nபெயர்கள் மறந்தாலும் சிரிப்புகள் மறவா,\nநட்பே என் முதல் சொத்து."],
+ ["4. சிறுகனூரின் பசி","வயிறு காலி, மனம் கனம்,\nபாகுபாட்டின் முகத்தை அங்கே கண்டேன்;\nஞாயிற்றுப் பிரார்த்தனையும் தினச் சுத்தமும்\nகற்றுத் தந்தன பொறுமையை."],
+ ["5. ஸ்ரீரங்கம் சத்திரம்","உழைப்புக்கு ஈடாய் உணவும் கல்வியும்,\nசத்திரத் திண்ணையில் என் கனவுகள்;\nஇலவசம் என்றாலும் வியர்வையால் வாங்கியது,\nஅதனால்தான் இன்னும் இனிக்கிறது."],
+ ["6. குரு கண்ணன்","தோள் தட்டிய கரம் ஒன்று,\n“மீண்டும் முயல்” என்ற சொல் ஒன்று;\nபள்ளம் தாண்டும் பாலமானவர்,\nஎன் அன்பு குரு கண்ணன்."],
+ ["7. தோல்வியின் பாடம்","பதினொன்றாம் வகுப்பில் விழுந்தேன்,\nவிழுந்த இடத்திலேயே எழுந்தேன்;\nதோல்வி முடிவல்ல என்று\nதேர்ச்சி வந்து சொன்னது."],
+ ["8. அரியலூர் விடுதி","அரசு விடுதியின் அறைகளில்\nஇயற்பியலோடு நட்பும் கற்றேன்;\nகார்த்திகேயன் முதல் பிரகாஷ் வரை\nஎல்லோரும் என் பயணத்தின் துணை."],
+ ["9. கோவையின் கனவு","துறைத் தலைவர் காட்டிய வழியில்\nடான்செட் மதிப்பெண் கதவைத் திறந்தது;\nகோவை நகரில் எம்.சி.ஏ தொடங்கியது,\nகற்றலுக்கு எல்லை இல்லை என்றது."],
+ ["10. என் குடும்பம்","அனிதா என் வாழ்வின் துணை,\nசிவனேசன், மேகமித்ரா இரு விளக்குகள்;\nநான் பட்ட பசியும் பாடும்\nஅவர்கள் சிரிப்பில் கரைகின்றன."],
+ ["11. தாய் செல்வம்","பசித்த வேளையில் நினைத்த முகம்,\nபிரிந்த தூரத்திலும் தொடர்ந்த குரல்;\nஎழுப்பைக்குடி மண்ணின் மணம் வீசும்\nஎன் தாய் செல்வத்தின் சேலை முந்தானை."],
+ ["12. தந்தை ராமசாமி","வார்த்தை குறைவு, அன்பு நிறைவு,\nவியர்வையில் எழுதிய வாழ்க்கைப் பாடம்;\nசி. ராமசாமி என்ற பெயர் கேட்டால்\nஎன் தலை தானாகவே நிமிர்கிறது."],
+ ["13. உடன்பிறப்புகள்","பால்ராஜ் அண்ணன் முன்னே நடந்தார்,\nசுதா தங்கை பின்னே வந்தாள்;\nஇன்னும் பல உடன்பிறப்புகள் சேர்ந்து\nஎங்கள் குடும்பம் ஒரு பெரும் தோப்பு."],
+ ["14. உழைப்பின் பாடம்","கூட்டிப் பெருக்கிய கைகள் இவை,\nசத்திரப் பணிகளில் தேய்ந்த கைகள்;\nஅந்த உழைப்பே இன்று எனக்கு\nவாழ்வின் முதல் சான்றிதழ்."],
+ ["15. விதிகளின் நடுவே","கண்டிப்பான விதிகள் கசந்தாலும்\nஒழுக்கத்தை அவை விதைத்தன;\nவளைந்து கொடுத்தும் நிமிர்ந்து நின்றும்\nவாழக் கற்றேன் அந்த நாட்களில்."],
+ ["16. வழிகாட்டிய ஆசிரியர்","பட்டத்தோடு நிற்காதே என்றார்,\nதுறைத் தலைவர் சொன்ன சொல் விதையானது;\nஅவர் காட்டிய ஒரு விரல் திசை\nஎன் எதிர்காலத்தின் வாசலானது."],
+ ["17. மனைவி அனிதா","பொறியியல் படித்த அறிவோடு\nபொறுமை சேர்ந்த அன்பும் கொண்டவள்;\nஅனிதா வந்த நாள் முதல்\nஎன் வீடு வீடாய் மலர்ந்தது."],
+ ["18. மகன் சிவனேசன்","என் கனவின் அடுத்த அத்தியாயம் நீ,\nசிவனேசா, உன் சிரிப்பே என் பலம்;\nநான் நடந்த கடினப் பாதையில்\nநீ மலர்ப்பாதையில் நடக்க வேண்டும்."],
+ ["19. மகள் மேகமித்ரா","மேகம் போல் மென்மையும் குளிர்மையும்,\nமித்ரா என்றால் தோழி என்பர்;\nமகளே, நீ என் வீட்டின் மழை,\nஉன் வருகையில் வாழ்வு குளிர்ந்தது."],
+ ["20. என் பயணம்","இழுப்பைக்குடி தொடங்கி கோவை வரை\nபசியும் தோல்வியும் படிகளாயின;\nவிழுந்து எழுந்த ஒவ்வொரு நாளும்\nஎன் கதைக்கு ஒளி சேர்த்தது."]
+];
+document.getElementById("kvgrid").innerHTML = poems.map(p => "<article class='poem'><h3>" + p[0] + "</h3><p>" + p[1] + "</p></article>").join("");
+
+show(0, false);
+</script>
+</body>
+</html>
